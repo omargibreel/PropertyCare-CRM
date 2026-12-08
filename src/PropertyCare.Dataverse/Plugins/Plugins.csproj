@@ -105,10 +105,11 @@
     <Compile Include="..\PropertyCare.Entities\Entities\pc_Visit.cs">
       <Link>Entities\pc_Visit.cs</Link>
     </Compile>
-    <Compile Include="CaseGuard.cs" />
+    <Compile Include="Common\Helper.cs" />
+    <Compile Include="Plugins\CaseGuard.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="PluginBase.cs" />
-    <Compile Include="RecordGuard.cs" />
+    <Compile Include="Plugins\RecordGuard.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Key.snk" />
